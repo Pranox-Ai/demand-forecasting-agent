@@ -1,5 +1,7 @@
 venv/
-data/raw/
-data/processed/features.csv
 __pycache__/
 .DS_Store
+data/raw/train.csv
+data/raw/test.csv
+data/raw/sample_submission.csv
+data/processed/features.csv
